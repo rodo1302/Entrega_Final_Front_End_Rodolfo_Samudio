@@ -1,0 +1,23 @@
+[
+  {
+    "estrellas": 5,
+    "comentario": "La calidad del papel de los cuadernos es increíble, no traspasa la tinta. Además el empaque ecológico vino con un detalle hermoso.",
+    "autor": "Mariana Costa",
+    "iniciales": "MC",
+    "detalle": "Cliente Verificada • Compró Cuaderno A5"
+  },
+  {
+    "estrellas": 4,
+    "comentario": "Los tonos de los marcadores son tal cual las fotos. El pedido llegó súper rápido y muy bien embalado.",
+    "autor": "Lucas Rossi",
+    "iniciales": "LR",
+    "detalle": "Cliente Verificado • Compró Set Marcadores"
+  },
+  {
+    "estrellas": 5,
+    "comentario": "Me encantó la estética botánica de Olivo. El planificador me ayudó muchísimo a organizar mi rutina semanal.",
+    "autor": "Sofía Gómez",
+    "iniciales": "SG",
+    "detalle": "Cliente Verificada • Compró Planificador"
+  }
+]

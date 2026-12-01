@@ -1,57 +1,67 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Font Awesome para fuentes -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
 
-  <!-- Font Awesome para fuentes -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap"
-    rel="stylesheet">
+    <!-- Font Awesome para íconos -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
 
-  <!-- Font Awesome para íconos -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Nuestro css interno va como ultimo link -->
+    <link rel="stylesheet" href="./css/styles.css" />
+    <title>Olivo Libreria</title>
+  </head>
 
-  <!-- Nuestro css interno va como ultimo link -->
-  <link rel="stylesheet" href="./css/styles.css">
-  <title>Olivo Libreria</title>
-</head>
-
-<body>
-  <header>
-    <div class="contenedor-logo">
-      <a href="#inicio" class="logo">
-        <i class="fa-solid fa-seedling"></i>
-        <span>Olivo Librería</span>
-      </a>
-    </div>
-    <nav class="header-nav">
-      <ul>
-        <li><a href="#inicio">Inicio</a></li>
-        <li><a href="#productos">Productos</a></li>
-        <li><a href="./pages/contacto.html">Contacto</a></li>
-        <li><a href="#reseñas">Reseñas</a></li>
-        <li><a href="./pages/carrito.html">🛒<span id="contador-carrito">0</span></a></li>
-      </ul>
-    </nav>
-  </header>
-  <main>
-    <section id="inicio" class="contenedor-inicio">
-      <div class="intro-inicio">
-        <h1 class="titulo-inicio tx-titulo">Inspiración natural para tus proyectos</h1>
-        <p class="subtitulo-inicio">Descubrí nuestra selección artesanal de agendas, papelería fina y útiles de
-          estudio
-          en
-          tonos tierra y naturaleza.</p>
-        <a href="#productos" class="btn btn-inicio">Ver Catálogo</a>
+  <body>
+    <header>
+      <div class="contenedor-logo">
+        <a href="#inicio" class="logo">
+          <i class="fa-solid fa-seedling"></i>
+          <span>Olivo Librería</span>
+        </a>
       </div>
-      <img src="./img/tienda.png" alt="teinda" class="imagen-inicio">
-    </section>
+      <nav class="header-nav">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="./pages/contacto.html">Contacto</a></li>
+          <li><a href="#reseñas">Reseñas</a></li>
+          <li>
+            <a href="./pages/carrito.html"
+              >🛒<span id="contador-carrito">0</span></a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section id="inicio" class="contenedor-inicio">
+        <div class="intro-inicio">
+          <h1 class="titulo-inicio tx-titulo">
+            Inspiración natural para tus proyectos
+          </h1>
+          <p class="subtitulo-inicio">
+            Descubrí nuestra selección artesanal de agendas, papelería fina y
+            útiles de estudio en tonos tierra y naturaleza.
+          </p>
+          <a href="#productos" class="btn btn-inicio">Ver Catálogo</a>
+        </div>
+        <img src="./img/tienda.png" alt="teinda" class="imagen-inicio" />
+      </section>
 
-    <section id="productos" class="contenedor-productos">
-      <h2 class="titulo-productos tx-titulo">Nuestros Productos</h2>
-      <div class="contenedor-tarjetas">
-        <!-- <article class="tarjeta">
+      <section id="productos" class="contenedor-productos">
+        <h2 class="titulo-productos tx-titulo">Nuestros Productos</h2>
+        <div id="contenedor-tarjetas" class="contenedor-tarjetas">
+          <!-- <article class="tarjeta">
           <img src="./img/acuarela.jpg" alt="acuarela">
           <h3 class="tx-titulo">Set Acuarelas Botánicas 12 Colores</h3>
           <p>$20.000.-</p>
@@ -75,20 +85,17 @@
           <p>$10.000.-</p>
           <button class="btn">Agregar al Carrito</button>
         </article> -->
-      </div>
-    </section>
+        </div>
+      </section>
 
-    <section id="reseñas" class="contenedor-reseñas">
-      <div class="titulo-reseñas">
-        <h2 class="tx-titulo">Lo que dicen nuestros clientes 🌿</h2>
-        <p>
-          Experiencias reales de quienes eligen la papelería botánica.
-        </p>
-      </div>
+      <section id="reseñas" class="contenedor-reseñas">
+        <div class="titulo-reseñas">
+          <h2 class="tx-titulo">Lo que dicen nuestros clientes 🌿</h2>
+          <p>Experiencias reales de quienes eligen la papelería botánica.</p>
+        </div>
 
-      <div class="grilla-reseñas">
-
-        <div class="tarjeta-reseña">
+        <div id="grilla-reseñas" class="grilla-reseñas">
+          <!-- <div class="tarjeta-reseña">
           <div>
             <div class="estrellas-reseña">
               <i class="fa-solid fa-star"></i>
@@ -150,26 +157,28 @@
               <span>Cliente Verificada • Compró Planificador</span>
             </div>
           </div>
+        </div> -->
         </div>
-
+      </section>
+    </main>
+    <footer>
+      <div class="contenedor-logo">
+        <a href="#" class="logo">
+          <i class="fa-solid fa-seedling"></i>
+          <span>Olivo Librería</span>
+        </a>
       </div>
-    </section>
-  </main>
-  <footer>
-    <div class="contenedor-logo">
-      <a href="#" class="logo">
-        <i class="fa-solid fa-seedling"></i>
-        <span>Olivo Librería</span>
-      </a>
-    </div>
-    <nav class="footer-nav">
-      <ul>
-        <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
-        <li><a href="#"><i class="fa-brands fa-whatsapp"></i></a></li>
-      </ul>
-    </nav>
-  </footer>
-  <script src="./js/index.js" type="module"></script>
-</body>
-
+      <nav class="footer-nav">
+        <ul>
+          <li>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+          </li>
+        </ul>
+      </nav>
+    </footer>
+    <script src="./js/index.js" type="module"></script>
+  </body>
 </html>
