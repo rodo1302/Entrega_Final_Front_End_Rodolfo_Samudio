@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nombre": "Set Acuarelas Botánicas 12 Colores",
+    "precio": 20000,
+    "imagen": "./img/acuarela.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Pluma de Tinta Gel Botánica",
+    "precio": 15000,
+    "imagen": "./img/pluma-gel.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "Cuaderno de Dibujo A4",
+    "precio": 8500,
+    "imagen": "./img/cuaderno.png"
+  },
+  {
+    "id": 4,
+    "nombre": "Planificador Semanal Botánico",
+    "precio": 12000,
+    "imagen": "./img/planificador.jpg"
+  },
+  {
+    "id": 5,
+    "nombre": "Abrochadora de Escritorio",
+    "precio": 9500,
+    "imagen": "./img/abrochadora.png"
+  },
+  {
+    "id": 6,
+    "nombre": "Portalápices Botánico Modelo 1",
+    "precio": 7500,
+    "imagen": "./img/porta-lapiz-1.jpg"
+  },
+  {
+    "id": 7,
+    "nombre": "Portalápices Botánico Modelo 2",
+    "precio": 8500,
+    "imagen": "./img/porta-lapiz-2.jpg"
+  },
+  {
+    "id": 8,
+    "nombre": "Set de Resaltadores Botánicos",
+    "precio": 9000,
+    "imagen": "./img/resaltadores.jpg"
+  }
+]
