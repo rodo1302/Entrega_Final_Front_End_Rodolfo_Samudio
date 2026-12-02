@@ -6,9 +6,12 @@ document.addEventListener("DOMContentLoaded", () => {
   const botonVaciar = document.getElementById("btn-vaciar-carrito");
 
   // Registrar el evento una sola vez para evitar acumular listeners.
-  botonVaciar.addEventListener("click", () => {
-    vaciarCarrito();
-    renderizarCarrito();
+  botonVaciar.addEventListener("click", async () => {
+    const vaciado = await vaciarCarrito();
+
+    if (vaciado) {
+      renderizarCarrito();
+    }
   });
 
   renderizarCarrito();
@@ -35,7 +38,8 @@ const renderizarCarrito = () => {
   }
 
   mensajeVacio.style.display = "none";
-  resumen.style.display = "block";
+  resumen.style.display = "flex";
+  resumen.style.flexDirection = "column";
 
   let total = 0;
 

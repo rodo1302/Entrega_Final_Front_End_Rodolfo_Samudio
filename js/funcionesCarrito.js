@@ -34,7 +34,7 @@ export const eliminarCarrito = (indice) => {
   carrito.splice(indice, 1);
   guardarCarrito(carrito);
   actualizarContador(carrito);
-  mostrarMensaje("Producto eliminado del carrito");
+  mostrarMensaje("Producto eliminado del carrito", "info");
 };
 
 export const vaciarCarrito = async () => {
@@ -52,6 +52,8 @@ export const vaciarCarrito = async () => {
   if (resultado.isConfirmed) {
     vaciarCarritoStorage();
     actualizarContador([]);
-    mostrarMensaje("Carrito vaciado");
+    mostrarMensaje("Carrito vaciado", "info");
+    return true;
   }
+  return false;
 };
