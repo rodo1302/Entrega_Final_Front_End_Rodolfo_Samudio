@@ -1,10 +1,22 @@
 export const actualizarContador = (carrito) => {
   const contador = document.getElementById("contador-carrito");
-  if (contador) {
-    contador.textContent = carrito.length;
+  let cont = 0;
+  if (carrito) {
+    carrito.forEach((prod) => {
+      cont += prod.cantidad;
+    });
+    contador.textContent = cont;
   }
 };
 
-export const mostrarMensaje = (texto) => {
-  alert(texto);
+export const mostrarMensaje = (mensaje, icono = "succes") => {
+  Swal.fire({
+    toast: true,
+    position: "top-end",
+    icon: icono,
+    title: mensaje,
+    showConfirmButton: false,
+    timer: 2000,
+    timerProgressBar: true,
+  });
 };
