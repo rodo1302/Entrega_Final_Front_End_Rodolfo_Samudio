@@ -9,7 +9,7 @@ export const actualizarContador = (carrito) => {
   }
 };
 
-export const mostrarMensaje = (mensaje, icono = "succes") => {
+export const mostrarMensaje = (mensaje, icono = "success") => {
   Swal.fire({
     toast: true,
     position: "top-end",

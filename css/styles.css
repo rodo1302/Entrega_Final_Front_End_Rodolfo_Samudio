@@ -364,7 +364,9 @@ footer {
 }
 
 .form-contacto {
-  max-width: 70rem;
+  width: 100%;
+  max-width: 90rem;
+  box-sizing: border-box;
   padding: 2rem;
   margin: 0 1rem 1rem 1rem;
   border: 1px solid var(--color-verde-sabio);
@@ -412,30 +414,6 @@ footer {
 }
 
 /* -------------------------------------------------------------------------- */
-/*                                 Media Query                                */
-/* -------------------------------------------------------------------------- */
-
-@media screen and (max-width: 48rem) {
-  .imagen-inicio {
-    display: none;
-  }
-  header {
-    flex-direction: column;
-  }
-  .contenedor-inicio {
-    padding: 10rem 2.4rem;
-    gap: 0.4rem;
-    min-height: 60vh;
-  }
-  .contenedor-productos {
-    padding-top: 10rem;
-  }
-  .contenedor-reseñas {
-    padding: 10rem 0;
-  }
-}
-
-/* -------------------------------------------------------------------------- */
 /*                                Mensaje error                               */
 /* -------------------------------------------------------------------------- */
 
@@ -449,7 +427,6 @@ footer {
 /* -------------------------------------------------------------------------- */
 /*                               SECCION CARRITO                              */
 /* -------------------------------------------------------------------------- */
-/* SECCION CARRITO */
 
 .carrito {
   max-width: 1100px;
@@ -499,14 +476,15 @@ footer {
 }
 
 .precio-carrito {
-  font-weight: 600;
+  font-weight: 700;
+  font-size: 1.4rem;
   color: #496b45;
 }
 
 .resumen-carrito {
   margin-top: 30px;
   padding: 20px;
-  text-align: right;
+  gap: 1rem;
   border-top: 1px solid #ddd;
   font-size: 20px;
   font-weight: 600;
@@ -520,7 +498,39 @@ footer {
   color: #777;
 }
 
-@media (max-width: 600px) {
+/* -------------------------------------------------------------------------- */
+/*                                 Media Query                                */
+/* -------------------------------------------------------------------------- */
+
+@media screen and (max-width: 48rem) {
+  .imagen-inicio {
+    display: none;
+  }
+  header {
+    flex-direction: column;
+  }
+  .contenedor-inicio {
+    padding: 10rem 2.4rem;
+    gap: 0.4rem;
+    min-height: 60vh;
+  }
+  .contenedor-productos {
+    padding-top: 10rem;
+  }
+  .contenedor-reseñas {
+    padding: 10rem 0;
+  }
+  .contenedor-form {
+    padding: 0 1rem;
+  }
+
+  .form-contacto {
+    padding: 1.5rem;
+  }
+
+  .titulo-contacto {
+    font-size: 1.8rem;
+  }
   .item-carrito {
     gap: 12px;
     padding: 12px;
